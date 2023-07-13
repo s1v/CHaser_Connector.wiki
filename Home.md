@@ -1,4 +1,5 @@
 # CHaserConnector リファレンスマニュアル
+[サンプル](https://github.com/s1v/CHaser_Connector/tree/master/CHaser_Connector_Sample)もあります。
 
 ## Connector
 ### Properties
