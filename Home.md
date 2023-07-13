@@ -6,7 +6,11 @@
 - `CurrentTurn`: 現在のターン。GetReady + (AnyAction)で1ターンとしてカウントします。
 
 ### Constructor
-> arguments: `string ip`接続先IPアドレス, `int port`接続先ポート番号, `string name` 表示名 
+> arguments:  
+> `string ip` 接続先IPアドレス  
+> `int port` 接続先ポート番号  
+> `string name` 表示名  
+> `bool doLogging = true` ログ出力可否
 
 ### Connect()
 コンストラクターに渡された値を元にCHaserサーバーとの接続を確立し、表示名を送信します。
