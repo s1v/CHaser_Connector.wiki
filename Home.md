@@ -7,7 +7,8 @@
 ### Constructor
 > arguments: `string ip`接続先IPアドレス, `int port`接続先ポート番号, `string name` 表示名 
 
-渡された値を元にCHaserサーバーとの接続を確立し、表示名を送信します。
+### Connect()
+コンストラクターに渡された値を元にCHaserサーバーとの接続を確立し、表示名を送信します。
 
 ### Dispose()
 CHaserサーバーから切断しClientを破棄します。
