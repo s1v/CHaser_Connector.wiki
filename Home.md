@@ -13,7 +13,7 @@
 > `bool doLogging = true` ログ出力可否
 
 ### Connect()
-コンストラクターに渡された値を元にCHaserサーバーとの接続を確立し、表示名を送信します。
+CHaserサーバーとの接続を確立し、表示名を送信します。
 
 ### Dispose()
 CHaserサーバーから切断しConnectorを破棄します。
